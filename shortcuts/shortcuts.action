@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ActionCollection version="2" name="Scripts">
+  <Actions category="Shortcuts">
+    <text>Shortcuts</text>
+    <Action name="shortcuts_settings">
+      <text>滑块设置</text>
+      <icon>configure</icon>
+      <activationFlags>0</activationFlags>
+    </Action>
+    <Action name="shortcuts_l_inc">
+      <text>亮度 +</text>
+      <activationFlags>1</activationFlags>
+    </Action>
+    <Action name="shortcuts_l_dec">
+      <text>亮度 -</text>
+      <activationFlags>1</activationFlags>
+    </Action>
+    <Action name="shortcuts_s_inc">
+      <text>饱和度 +</text>
+      <activationFlags>1</activationFlags>
+    </Action>
+    <Action name="shortcuts_s_dec">
+      <text>饱和度 -</text>
+      <activationFlags>1</activationFlags>
+    </Action>
+    <Action name="shortcuts_h_inc">
+      <text>色相 +</text>
+      <activationFlags>1</activationFlags>
+    </Action>
+    <Action name="shortcuts_h_dec">
+      <text>色相 -</text>
+      <activationFlags>1</activationFlags>
+    </Action>
+    <Action name="shortcuts_opacity_0">
+      <text>不透明度 0</text>
+      <activationFlags>1</activationFlags>
+    </Action>
+    <Action name="shortcuts_opacity_1">
+      <text>不透明度 1</text>
+      <activationFlags>1</activationFlags>
+    </Action>
+    <Action name="shortcuts_opacity_2">
+      <text>不透明度 2</text>
+      <activationFlags>1</activationFlags>
+    </Action>
+    <Action name="shortcuts_opacity_3">
+      <text>不透明度 3</text>
+      <activationFlags>1</activationFlags>
+    </Action>
+    <Action name="shortcuts_opacity_4">
+      <text>不透明度 4</text>
+      <activationFlags>1</activationFlags>
+    </Action>
+    <Action name="shortcuts_opacity_5">
+      <text>不透明度 5</text>
+      <activationFlags>1</activationFlags>
+    </Action>
+    <Action name="shortcuts_opacity_6">
+      <text>不透明度 6</text>
+      <activationFlags>1</activationFlags>
+    </Action>
+    <Action name="shortcuts_opacity_7">
+      <text>不透明度 7</text>
+      <activationFlags>1</activationFlags>
+    </Action>
+    <Action name="shortcuts_opacity_8">
+      <text>不透明度 8</text>
+      <activationFlags>1</activationFlags>
+    </Action>
+    <Action name="shortcuts_opacity_9">
+      <text>不透明度 9</text>
+      <activationFlags>1</activationFlags>
+    </Action>
+  </Actions>
+</ActionCollection>
