@@ -292,6 +292,7 @@ class KeyCaptureButton(QtWidgets.QPushButton):
         self.text_value = value or ""
         self.capturing = False
         self.down = []
+        self.order = []
         self._refresh()
         self.clicked.connect(self._begin)
 
@@ -301,17 +302,19 @@ class KeyCaptureButton(QtWidgets.QPushButton):
     def _begin(self):
         self.capturing = True
         self.down = []
+        self.order = []
         self.setText("按下按键…")
         self.setFocus()
 
     def _cancel(self):
         self.capturing = False
         self.down = []
+        self.order = []
         self._refresh()
 
     def _combo(self):
-        mods = {name for name, value in MOD_KEYS.items() if value in self.down}
-        keys = [key for key in self.down if key not in MOD_VALUES]
+        mods = {name for name, value in MOD_KEYS.items() if value in self.order}
+        keys = [key for key in self.order if key not in MOD_VALUES]
         tokens = [name for name in ("Ctrl", "Alt", "Shift", "Meta") if name in mods]
         if keys:
             token = QtGui.QKeySequence(keys[-1]).toString()
@@ -335,6 +338,8 @@ class KeyCaptureButton(QtWidgets.QPushButton):
             return
         if key not in self.down:
             self.down.append(key)
+        if key not in self.order:
+            self.order.append(key)
         self.setText(self._combo() or "按下按键…")
 
     def keyReleaseEvent(self, event):
